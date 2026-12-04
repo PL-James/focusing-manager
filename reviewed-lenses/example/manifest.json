@@ -1,0 +1,21 @@
+{
+  "schema": "ptp-topic-lens/1",
+  "scope": {
+    "publisher": "demo",
+    "document": "sample-leaflet",
+    "revision": "v1",
+    "market": "IE",
+    "language": "en",
+    "batch": null
+  },
+  "sourceDigest": "82239a9a9f37374006ea7aba416f8978bc1068b13758db419bf35e47db0e7ad9",
+  "review": "synthetic-example",
+  "issuedAt": 0,
+  "expiresAt": 1,
+  "topics": [
+    {
+      "id": "storage",
+      "anchor": "storage"
+    }
+  ]
+}

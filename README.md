@@ -2,6 +2,13 @@
 
 [![License](https://img.shields.io/badge/license-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache)
 
+## Reviewed topic lenses for PTP
+
+This fork adds an opt-in signed topic-lens API and a browser-compatible reader. It
+binds a navigation target to the exact approved leaflet bytes and publisher scope.
+See [Reviewed topic lenses](reviewed-lenses/README.md) for signing, serving,
+local topic selection and the synthetic storage example.
+
 ## Table of contents
 
 - [Focusing Manager](#focusing-manager)

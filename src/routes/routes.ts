@@ -2,6 +2,8 @@ import { Router } from "express";
 import * as preprocessingController from "../controllers/preprocessingController";
 import * as lensesController from "../controllers/lensesController";
 import * as focusController from "../controllers/focusController";
+import { reviewedLens } from "../controllers/reviewedLensController";
+
 export const FocusingManagerRouter: Router = Router();
 
 FocusingManagerRouter.get("/preprocessing", preprocessingController.getPreprocessingServices);
@@ -11,3 +13,5 @@ FocusingManagerRouter.get("/lenses", lensesController.getLensesNames);
 FocusingManagerRouter.get("/lenses/:lensId", lensesController.getLensById);
 FocusingManagerRouter.post("/focus/:epiId", focusController.focus);
 FocusingManagerRouter.post("/focus", focusController.focus);
+
+FocusingManagerRouter.get("/v1/reviewed-lenses/:packageId", reviewedLens);
