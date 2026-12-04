@@ -9,6 +9,7 @@ on:
 
 jobs:
   publish-helm:
+    if: github.repository_owner == 'Gravitate-Health'
     uses: Gravitate-Health/reusable-workflows/.github/workflows/helm-publish.yml@main
     secrets: inherit  # Pass secrets from calling workflow
     permissions:

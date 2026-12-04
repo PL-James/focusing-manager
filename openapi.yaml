@@ -7,6 +7,29 @@ info:
 servers:
   - url: https://fosps.gravitatehealth.eu
 paths:
+  /focusing/v1/reviewed-lenses/{packageId}:
+    get:
+      summary: Get the signed topic package for a resolved leaflet
+      parameters:
+        - name: packageId
+          in: path
+          required: true
+          schema:
+            type: string
+            pattern: '^[a-f0-9]{64}$'
+      responses:
+        "200":
+          description: Signed package bytes. Use the currently assigned package ID and publisher key.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [payload, signature]
+                properties:
+                  payload: {type: string}
+                  signature: {type: string, format: byte}
+        "404":
+          description: Package unavailable or reviewed lenses disabled
   /focusing/preprocessing:
     get:
       tags:
